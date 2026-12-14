@@ -1,0 +1,4 @@
+[project]
+name = "xemoq"
+version = "0.1.0"
+description = "xemoq: compact csv utility for date iso lint (python)"
